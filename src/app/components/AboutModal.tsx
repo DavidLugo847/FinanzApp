@@ -109,12 +109,6 @@ export default function AboutModal({ isOpen, onClose }: AboutModalProps) {
                   <p className="font-semibold text-theme-primary">
                     Edinson David Barrera Lugo
                   </p>
-                  <p className="text-xs text-theme-secondary">
-                    Desarrollador Full Stack
-                  </p>
-                  <p className="text-xs text-theme-muted mt-0.5">
-                    React · TypeScript · SQLite
-                  </p>
                 </div>
               </div>
               <div className="flex items-center gap-3 p-3 card-bg rounded-xl border border-theme">
@@ -123,13 +117,7 @@ export default function AboutModal({ isOpen, onClose }: AboutModalProps) {
                 </div>
                 <div className="flex-1">
                   <p className="font-semibold text-theme-primary">
-                    Nombre del Compañero
-                  </p>
-                  <p className="text-xs text-theme-secondary">
-                    Diseñador UI/UX · Desarrollador
-                  </p>
-                  <p className="text-xs text-theme-muted mt-0.5">
-                    Diseño · Tailwind · Testing
+                    Sandra Milena Rojas Novoa
                   </p>
                 </div>
               </div>

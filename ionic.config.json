@@ -1,0 +1,7 @@
+{
+  "name": "FinanzApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

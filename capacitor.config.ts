@@ -1,9 +1,20 @@
-import type { CapacitorConfig } from '@capacitor/cli';
+import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
-  appId: 'io.ionic.starter',
-  appName: 'FinanzApp',
-  webDir: 'dist'
+  appId: "com.finanzapp.app",
+  appName: "FinanzApp",
+  webDir: "dist",
+  bundledWebRuntime: false,
+  plugins: {
+    CapacitorSQLite: {
+      iosDatabaseLocation: "Library/CapacitorDatabase",
+      androidDatabaseLocation: "default",
+      electronDatabaseLocation: "default",
+    },
+  },
+  server: {
+    androidScheme: "https",
+  },
 };
 
 export default config;
